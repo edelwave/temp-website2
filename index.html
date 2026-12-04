@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Edelwave — programmation informatique à Cergy. Java, .NET, Angular, microservices, DevOps, Kubernetes, architectures et open source."
+      content="Edelwave — programmation informatique."
     />
     <title>Edelwave — Programmation informatique</title>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -42,9 +42,9 @@
           <a href="#expertises">Expertises</a>
           <a href="#stack">Technologies</a>
           <a href="#approche">Approche</a>
+          <a href="#blog">Blog</a>
           <a href="#contact">Contact</a>
         </nav>
-        <a class="btn btn-small btn-light header-cta" href="#contact">Nous écrire</a>
       </div>
     </header>
 
@@ -59,7 +59,7 @@
         />
         <div class="hero-shade"></div>
         <div class="shell hero-content">
-          <p class="eyebrow">Programmation informatique · 6201Z</p>
+          <p class="eyebrow">Programmation informatique</p>
           <h1 class="hero-title">Edelwave</h1>
           <p class="hero-lead">
             Conception, développement et architectures logicielles — de Java à .NET,
@@ -70,6 +70,28 @@
             <a class="btn btn-ghost" href="#contact">Parler d’un projet</a>
           </div>
         </div>
+        <svg
+          class="hero-wave wave-line"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            fill="currentColor"
+            d="M0,64 C180,112 420,16 720,56 C1020,96 1260,24 1440,64 L1440,120 L0,120 Z"
+          />
+        </svg>
+        <svg
+          class="hero-wave secondary wave-line"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            fill="currentColor"
+            d="M0,72 C240,20 480,110 720,70 C960,30 1200,100 1440,60 L1440,120 L0,120 Z"
+          />
+        </svg>
       </section>
 
       <section class="section" id="expertises">
@@ -204,11 +226,51 @@
         </div>
       </section>
 
+      <section class="section section-muted" id="blog">
+        <div class="shell">
+          <p class="eyebrow dark">Blog</p>
+          <h2 class="section-title">Quelques lectures utiles.</h2>
+          <p class="section-text">
+            Des articles courts, concrets, pour avancer sur vos projets.
+          </p>
+          <div class="blog-list">
+            <a class="blog-item" href="blog/dockeriser-api-java.html">
+              <time datetime="2026-11-18">18 nov. 2026</time>
+              <div>
+                <h3>Dockeriser une API Java en une journée</h3>
+                <p>Dockerfile, healthcheck et premier déploiement — le minimum utile.</p>
+              </div>
+              <span class="blog-tag">Java</span>
+            </a>
+            <a class="blog-item" href="blog/pipeline-angular-dotnet.html">
+              <time datetime="2026-10-02">2 oct. 2026</time>
+              <div>
+                <h3>Un pipeline CI/CD simple pour Angular et .NET</h3>
+                <p>Build, tests, artefact : une chaîne claire sans usine à gaz.</p>
+              </div>
+              <span class="blog-tag">DevOps</span>
+            </a>
+            <a class="blog-item" href="blog/checklist-kubernetes.html">
+              <time datetime="2026-09-12">12 sept. 2026</time>
+              <div>
+                <h3>Checklist avant Kubernetes en production</h3>
+                <p>Ce qu’il faut avoir avant d’orchestrer — et ce qui peut attendre.</p>
+              </div>
+              <span class="blog-tag">Kubernetes</span>
+            </a>
+          </div>
+          <p class="blog-more">
+            <a href="blog/index.html">Voir tous les articles →</a>
+          </p>
+        </div>
+      </section>
+
       <section class="section section-dark" id="contact">
+        <div class="glow-orb" aria-hidden="true"></div>
         <div class="shell contact">
           <div>
             <p class="eyebrow light">Contact</p>
-            <h2 class="section-title light">Parlons de votre prochain chantier logiciel.</h2>
+            <h2 class="section-title light">Parlons de votre prochaine vague.</h2>
             <p class="section-text light">
               Un besoin en développement, une modernisation, une plateforme à
               industrialiser : écrivez-nous.
@@ -241,14 +303,17 @@
 
     <footer class="site-footer">
       <div class="shell footer-inner">
-        <img
-          class="footer-logo"
-          src="assets/logo-wordmark-header.jpg"
-          alt="Edelwave"
-          width="140"
-          height="42"
-        />
-        <p>© <span data-year></span> Edelwave — Programmation informatique</p>
+        <a class="footer-brand" href="#top">
+          <img
+            class="footer-logo"
+            src="assets/logo-wordmark-header.jpg"
+            alt=""
+            width="140"
+            height="42"
+          />
+          <span class="footer-brand-name">Edelwave</span>
+        </a>
+        <p>© <span data-year></span> Edelwave — Programmation informatique, Cergy.</p>
       </div>
     </footer>
 

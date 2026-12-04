@@ -8,7 +8,7 @@ if (year) {
 }
 
 function onScroll() {
-  if (!header) return;
+  if (!header || header.classList.contains("on-light")) return;
   header.classList.toggle("is-scrolled", window.scrollY > 24);
 }
 
