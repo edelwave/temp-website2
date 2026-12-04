@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Edelwave — programmation informatique."
+    />
+    <title>Edelwave — Programmation informatique</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Sora:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="wave-backdrop" aria-hidden="true">
+        <div class="glow-orb glow-orb-a"></div>
+        <div class="glow-orb glow-orb-b"></div>
+        <svg class="backdrop-wave wave-line" viewBox="0 0 1440 160" preserveAspectRatio="none">
+          <path fill="currentColor" d="M0,96 C240,160 480,32 720,80 C960,128 1200,48 1440,96 L1440,160 L0,160 Z" />
+        </svg>
+        <svg class="backdrop-wave secondary wave-line" viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path fill="currentColor" d="M0,64 C180,112 420,16 720,56 C1020,96 1260,24 1440,64 L1440,120 L0,120 Z" />
+        </svg>
+      </div>
+
+    <header class="site-header light-home" data-header>
+      <div class="shell header-inner">
+                        <a class="brand" href="#top" aria-label="Edelwave — accueil">
+          <img
+            class="brand-logo"
+            src="assets/logo-wordmark-header.png"
+            alt="Edelwave"
+            width="200"
+            height="50"
+          />
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-nav-toggle
+        >
+          Menu
+        </button>
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a href="#expertises">Expertises</a>
+          <a href="#stack">Technologies</a>
+          <a href="#approche">Approche</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero hero-light">
+        <div class="shell hero-content">
+          <p class="eyebrow dark">Programmation informatique</p>
+          <h1 class="hero-title ink">Edelwave</h1>
+          <p class="hero-lead ink">
+            Conception, développement et architectures logicielles — de Java à .NET,
+            d’Angular aux microservices, jusqu’au cloud et à l’open source.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#expertises">Voir nos expertises</a>
+            <a class="btn btn-outline" href="#contact">Parler d’un projet</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="expertises">
+        <div class="shell">
+          <p class="eyebrow dark">Expertises</p>
+          <h2 class="section-title">Des domaines qui couvrent tout le cycle logiciel.</h2>
+          <p class="section-text">
+            Edelwave accompagne la conception, le développement, l’intégration et
+            l’exploitation de logiciels, applications, sites et systèmes informatiques.
+          </p>
+          <div class="expertise-grid">
+            <article>
+              <h3>Ingénierie logicielle</h3>
+              <p>
+                Applications métier, APIs et backends robustes en Java et .NET —
+                conçus pour durer et évoluer.
+              </p>
+            </article>
+            <article>
+              <h3>Frontends modernes</h3>
+              <p>
+                Interfaces Angular soignées, performantes et maintenables pour vos
+                portails et produits digitaux.
+              </p>
+            </article>
+            <article>
+              <h3>Microservices &amp; APIs</h3>
+              <p>
+                Découpage métier, contrats clairs, résilience et scalabilité —
+                sans complexité gratuite.
+              </p>
+            </article>
+            <article>
+              <h3>DevOps &amp; Kubernetes</h3>
+              <p>
+                CI/CD, conteneurs, orchestration K8s, observabilité : livrer souvent,
+                en confiance.
+              </p>
+            </article>
+            <article>
+              <h3>Architectures SI</h3>
+              <p>
+                Cadrage, modernisation de monolithes, intégrations et trajectoires
+                cloud adaptées à votre contexte.
+              </p>
+            </article>
+            <article>
+              <h3>Open source</h3>
+              <p>
+                Choix de stacks ouvertes, contribution raisonnée, gouvernance et
+                maîtrise des dépendances.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="stack">
+        <div class="shell">
+          <p class="eyebrow dark">Technologies</p>
+          <h2 class="section-title">Une stack large, choisie avec méthode.</h2>
+          <p class="section-text">
+            Nous travaillons là où la valeur est réelle — pas une liste pour remplir
+            une page, mais des outils maîtrisés au quotidien.
+          </p>
+          <div class="stack-groups">
+            <div>
+              <h3>Backend</h3>
+              <ul class="tech-list">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>.NET</li>
+                <li>APIs REST / événements</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Frontend</h3>
+              <ul class="tech-list">
+                <li>Angular</li>
+                <li>TypeScript</li>
+                <li>Design systems</li>
+                <li>Accessibilité</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Plateforme</h3>
+              <ul class="tech-list">
+                <li>Microservices</li>
+                <li>Docker</li>
+                <li>Kubernetes</li>
+                <li>CI/CD</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Pratique</h3>
+              <ul class="tech-list">
+                <li>Architecture</li>
+                <li>DevOps</li>
+                <li>Open source</li>
+                <li>Qualité &amp; tests</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="approche">
+        <div class="shell approach">
+          <div>
+            <p class="eyebrow dark">Approche</p>
+            <h2 class="section-title">Clarté technique, livraison concrète.</h2>
+            <p class="section-text">
+              Comme les cabinets IT qui inspirent notre exigence : expertise réelle,
+              décisions assumées, et un rendu dont on peut être fier — de la startup
+              au SI existant.
+            </p>
+          </div>
+          <ol class="steps">
+            <li>
+              <strong>Comprendre</strong>
+              <span>Enjeux métier, contraintes, dette et opportunités.</span>
+            </li>
+            <li>
+              <strong>Concevoir</strong>
+              <span>Architecture, stack et trajectoire de livraison.</span>
+            </li>
+            <li>
+              <strong>Réaliser</strong>
+              <span>Code, tests, automatisation et mise en production.</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="blog">
+        <div class="shell">
+          <p class="eyebrow dark">Blog</p>
+          <h2 class="section-title">Quelques lectures utiles.</h2>
+          <p class="section-text">
+            Des articles courts, concrets, pour avancer sur vos projets.
+          </p>
+          <div class="blog-list">
+            <a class="blog-item" href="blog/dockeriser-api-java.html">
+              <time datetime="2026-11-18">18 nov. 2026</time>
+              <div>
+                <h3>Dockeriser une API Java en une journée</h3>
+                <p>Dockerfile, healthcheck et premier déploiement — le minimum utile.</p>
+              </div>
+              <span class="blog-tag">Java</span>
+            </a>
+            <a class="blog-item" href="blog/pipeline-angular-dotnet.html">
+              <time datetime="2026-10-02">2 oct. 2026</time>
+              <div>
+                <h3>Un pipeline CI/CD simple pour Angular et .NET</h3>
+                <p>Build, tests, artefact : une chaîne claire sans usine à gaz.</p>
+              </div>
+              <span class="blog-tag">DevOps</span>
+            </a>
+            <a class="blog-item" href="blog/checklist-kubernetes.html">
+              <time datetime="2026-09-12">12 sept. 2026</time>
+              <div>
+                <h3>Checklist avant Kubernetes en production</h3>
+                <p>Ce qu’il faut avoir avant d’orchestrer — et ce qui peut attendre.</p>
+              </div>
+              <span class="blog-tag">Kubernetes</span>
+            </a>
+          </div>
+          <p class="blog-more">
+            <a href="blog/index.html">Voir tous les articles →</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="contact">
+        <div class="glow-orb" aria-hidden="true"></div>
+        <div class="shell contact">
+          <div>
+            <p class="eyebrow light">Contact</p>
+            <h2 class="section-title light">Parlons de votre prochaine vague.</h2>
+            <p class="section-text light">
+              Un besoin en développement, une modernisation, une plateforme à
+              industrialiser : écrivez-nous.
+            </p>
+          </div>
+          <div class="contact-card">
+            <dl>
+              <div>
+                <dt>Société</dt>
+                <dd>Edelwave · SAS</dd>
+              </div>
+              <div>
+                <dt>Activité</dt>
+                <dd>Programmation informatique</dd>
+              </div>
+              <div>
+                <dt>Adresse</dt>
+                <dd>11 allée Fleurie, 95800 Cergy</dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:hello@edelwave.com">hello@edelwave.com</a></dd>
+              </div>
+            </dl>
+            <a class="btn btn-accent" href="mailto:hello@edelwave.com">Envoyer un message</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+        <footer class="site-footer vite-footer">
+      <div class="shell footer-inner">
+        <a class="footer-brand" href="#top" aria-label="Edelwave">
+          <img
+            class="footer-logo"
+            src="assets/logo-wordmark-header.png"
+            alt="Edelwave"
+            width="200"
+            height="50"
+          />
+        </a>
+        <p>© <span data-year></span> Edelwave</p>
+      </div>
+    </footer>
+
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
